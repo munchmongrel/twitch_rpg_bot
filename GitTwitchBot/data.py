@@ -3,7 +3,7 @@
 import os
 import json
 
-folder_path = r"D:\Streaming\Server\SaveData"
+folder_path = r""
 song_data_path = os.path.join(folder_path, "song.txt")
 town_data_path = os.path.join(folder_path, "town.txt")
 action_cooldown_path = os.path.join(folder_path, "action_cooldown_timer.txt")
