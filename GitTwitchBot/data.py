@@ -3,6 +3,7 @@
 import os
 import json
 
+# Add the base folder path here that contains all of the txt files for save data etc
 folder_path = r""
 song_data_path = os.path.join(folder_path, "song.txt")
 town_data_path = os.path.join(folder_path, "town.txt")
