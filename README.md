@@ -5,3 +5,5 @@ For example, this would be how I formatted a command on Streamer.Bot:
 1. Fetch URL (pastebin link here)
 2. Fetch URL (http://%server_ip%:8000/areas?user=%userName%)
 3. Twitch Message (%response%)
+
+There is also a local CLI version that just needs an updated folder path in the data.py to function which gives a basic idea of how the game worked, though it is somewhat deprecated, the main Twitch bot is the most recent version.
