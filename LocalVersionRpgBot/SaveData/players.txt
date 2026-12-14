@@ -1,0 +1,1 @@
+player|monk|berserker|9|51|empty|rod|platemail|guano=4,potion=10,panacea=82,staff=1,loincloth=1|monk,thief,cryomancer,berserker,druid,archer,herbalist,alchemist,elementalist,sentinel,tanner|monk,berserker,alchemist

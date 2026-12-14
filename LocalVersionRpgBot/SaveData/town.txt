@@ -1,0 +1,1 @@
+{"player_houses": {"player": {"storage": {"staff": 0}, "pets": [], "type": "shack", "size": 10, "visitable": false}}}
